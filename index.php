@@ -25,6 +25,7 @@
 
     <div class="text-center">
     <h1 class="py-2 bg-primary  text-light">داشبورد اصلی</h1>
+    <h1 class="py-2 bg-primary  text-light">عنوان دومg</h1>
     </div>
         <!-- ردیف کارت‌های آماری -->
         <div class="row g-4 mb-4">
